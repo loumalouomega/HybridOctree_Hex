@@ -1,4 +1,5 @@
 #include "HexGen.h"
+#include <cmath>
 double ELEM_THRES = 0.01;// element floating quality threshold
 int octreeENum; int hexMeshENum;
 
